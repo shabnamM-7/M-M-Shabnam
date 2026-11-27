@@ -1,13 +1,13 @@
-Hey there! Iam M M Shabnam
+Hey there! I am M M Shabnam
 
 Third Semester
 AI & Machine Learning Engineering Student
-VTU – 2025 Scheme
-Karnataka, India
+ VTU – 2025 Scheme
+ Karnataka, India
 
 About Me
 
-I'm an engineering student exploring the world of technology, programming and Artificial Intelligence. I enjoy learning new concepts, experimenting with code and finding ways to turn what I learn into practical solutions.
+I am an engineering student exploring the world of technology, programming and Artificial Intelligence. I enjoy learning new concepts, experimenting with code and finding ways to turn what I learn into practical solutions.
 
 - Currently strengthening my programming and computer science fundamentals.
 - Interested in Artificial Intelligence, Machine Learning and emerging technologies.
@@ -44,7 +44,7 @@ Tools and Technologies
 
 Projects
 
-I'm currently focusing on building a strong foundation in programming and exploring different areas of computer science.
+I am currently focusing on building a strong foundation in programming and exploring different areas of computer science.
 
 I plan to use this space to share my coding practice, academic work, experiments and personal projects as I continue learning.
 
