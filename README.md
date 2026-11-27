@@ -1,6 +1,7 @@
 Hey there! I'm M M Shabnam
 
-Third Semester AI & Machine Learning Engineering Student
+Third Semester
+AI & Machine Learning Engineering Student
 VTU – 2025 Scheme
 Karnataka, India
 
